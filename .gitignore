@@ -1,0 +1,6 @@
+node_modules
+dist
+.terraform/
+terraform.tfstate*
+backend/uploads/*
+!backend/uploads/.gitkeep
